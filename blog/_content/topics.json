@@ -60,7 +60,8 @@
   "angle": "one action for the week",
   "sources_hint": "export file + official sources for every number",
   "art": "check",
-  "target_date": "2026-12-01"
+  "target_date": "2026-12-01",
+  "done": "2026-12-01"
  },
  {
   "slug": "gift-card-rules-fees-expiration",
