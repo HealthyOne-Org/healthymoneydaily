@@ -83,7 +83,8 @@
   "sources_hint": "FOMC statement Dec 9; H.15; November CPI (Dec 10)",
   "art": "rates",
   "target_date": "2026-12-10",
-  "event": "fed:2026-12-09"
+  "event": "fed:2026-12-09",
+  "done": "2026-12-10"
  },
  {
   "slug": "january-bills-after-the-holidays",
