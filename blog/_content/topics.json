@@ -94,7 +94,8 @@
   "angle": "past-due tracking + payment-won't-clear warning",
   "sources_hint": "CFPB on minimum payments and late fees; Fed G.19",
   "art": "calendar",
-  "target_date": "2026-12-15"
+  "target_date": "2026-12-15",
+  "done": "2026-12-15"
  },
  {
   "slug": "subscription-audit-before-new-year",
