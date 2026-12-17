@@ -105,7 +105,8 @@
   "angle": "recurring bills in the 30-day forecast",
   "sources_hint": "FTC click-to-cancel guidance (verify current status); CFPB",
   "art": "check",
-  "target_date": "2026-12-17"
+  "target_date": "2026-12-17",
+  "done": "2026-12-17"
  },
  {
   "slug": "money-check-2026-12-21",
