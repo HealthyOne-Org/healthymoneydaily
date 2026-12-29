@@ -127,7 +127,8 @@
   "angle": "paycheck preview: start with a balance and a paycheck",
   "sources_hint": "BLS Consumer Expenditure Survey categories",
   "art": "calendar",
-  "target_date": "2026-12-29"
+  "target_date": "2026-12-29",
+  "done": "2026-12-29"
  },
  {
   "slug": "catch-up-on-past-due-bills",
